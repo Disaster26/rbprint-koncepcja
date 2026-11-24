@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Drukarnia RB Print Zagnańsk / Kielce - druk offsetowy, cyfrowy, introligatornia</title>
+<meta name="description" content="Drukarnia RB Print pod Kielcami: druk offsetowy do B1+, druk cyfrowy do B2, introligatornia, falcowanie map, lakierowanie UV wybiórcze. Dla agencji, wydawnictw, przemysłu i drukarni.">
+<meta name="theme-color" content="#1A1A18">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" href="fonts/barlow-condensed-latin-700.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/barlow-latin-400.woff2" crossorigin>
+<link rel="preload" as="image" href="img/etykiety-1024.webp" imagesrcset="img/etykiety-640.webp 640w, img/etykiety-1024.webp 1024w, img/etykiety-1600.webp 1600w, img/etykiety-2400.webp 2400w, img/etykiety-3264.webp 3264w" imagesizes="(max-aspect-ratio:4/3) 134vh, 100vw" fetchpriority="high">
+<style>
+@font-face{font-family:BC;src:url(fonts/barlow-condensed-latin-700.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201E,U+2022,U+2026}
+@font-face{font-family:BC;src:url(fonts/barlow-condensed-pl-700.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0100-024F}
+@font-face{font-family:Bw;src:url(fonts/barlow-latin-400.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201E,U+2022,U+2026}
+@font-face{font-family:Bw;src:url(fonts/barlow-pl-400.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0100-024F}
+@font-face{font-family:Bw;src:url(fonts/barlow-latin-600.woff2) format("woff2");font-weight:600;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201E,U+2022,U+2026}
+@font-face{font-family:Bw;src:url(fonts/barlow-pl-600.woff2) format("woff2");font-weight:600;font-display:swap;unicode-range:U+0100-024F}
+:root{--red:#E4001E;--red-d:#B80018;--yel:#FFED00;--ink:#1A1A18;--txt:#2B2B29;--mut:#5C5F63;--grey:#F1F2F4;--line:#DADDE1;--w:1240px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--txt);font:17px/1.6 Bw,system-ui,"Segoe UI",Arial,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:BC,"Arial Narrow",sans-serif;font-weight:700;color:var(--ink);line-height:1.05;margin:0;letter-spacing:.005em}
+h2{font-size:clamp(34px,4.4vw,56px)}
+h3{font-size:26px}
+p{margin:0 0 1em}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;font:600 17px/1 Bw,sans-serif;text-decoration:none;border:2px solid transparent;border-radius:3px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-d)}
+.btn-line{border-color:rgba(255,255,255,.85);color:#fff}
+.btn-line:hover{background:#fff;color:var(--ink)}
+.btn-yel{background:var(--yel);color:var(--ink)}
+.btn-yel:hover{background:#fff}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* pasek kontrolny druku: motyw powtarzany jako separator */
+.pasek{display:flex;height:8px}
+.pasek i{flex:1}
+.pasek i:nth-child(4n+1){background:var(--yel)}
+.pasek i:nth-child(4n+2){background:var(--red)}
+.pasek i:nth-child(4n+3){background:var(--ink)}
+.pasek i:nth-child(4n+4){background:#fff}
+
+/* znaczniki cięcia na rogach zdjęć */
+.ciecie{position:relative}
+.ciecie::before,.ciecie::after{content:"";position:absolute;width:22px;height:22px;pointer-events:none;z-index:2}
+.ciecie::before{top:-9px;left:-9px;border-top:1.5px solid currentColor;border-left:1.5px solid currentColor;clip-path:polygon(0 0,100% 0,100% 1.5px,1.5px 1.5px,1.5px 100%,0 100%)}
+.ciecie::after{bottom:-9px;right:-9px;border-bottom:1.5px solid currentColor;border-right:1.5px solid currentColor}
+
+/* nagłówek */
+.top{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:72px}
+.logo{display:block;flex:none;width:150px;color:var(--ink)}
+.logo svg{display:block;width:100%;height:auto}
+.menu{display:flex;gap:26px;margin-left:auto}
+.menu a{text-decoration:none;font-weight:600;font-size:16px;padding:6px 0;border-bottom:2px solid transparent}
+.menu a:hover{border-color:var(--red)}
+.menu a[aria-current]{border-color:var(--red)}
+.tel{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 21px/1 BC,sans-serif;color:var(--ink);white-space:nowrap}
+.tel svg{width:18px;height:18px;color:var(--red)}
+.burger{display:none;margin-left:auto;width:48px;height:48px;border:0;background:none;padding:12px;cursor:pointer}
+.burger span{display:block;height:2px;background:var(--ink);margin:6px 0;transition:transform .2s,opacity .2s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+/* pierwszy ekran */
+.hero{position:relative;color:#fff;background:var(--ink);min-height:calc(100svh - 72px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
+.hero picture img{object-fit:cover;object-position:62% 50%}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(18,18,16,.86) 0%,rgba(18,18,16,.66) 38%,rgba(18,18,16,.12) 68%,rgba(18,18,16,0) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:64px;padding-bottom:72px}
+.hero-txt{max-width:640px}
+.hero h1{color:#fff;font-size:clamp(40px,5.2vw,72px);line-height:1.02;margin-bottom:22px}
+.hero p{font-size:clamp(17px,1.35vw,20px);max-width:560px;color:rgba(255,255,255,.92);margin-bottom:30px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px}
+.hero .ramka{position:absolute;inset:28px;z-index:2;pointer-events:none;color:rgba(255,255,255,.75)}
+.hero .ramka i{position:absolute;width:26px;height:26px}
+.hero .ramka i:nth-child(1){top:0;left:0;border-top:1.5px solid;border-left:1.5px solid}
+.hero .ramka i:nth-child(2){top:0;right:0;border-top:1.5px solid;border-right:1.5px solid}
+.hero .ramka i:nth-child(3){bottom:0;left:0;border-bottom:1.5px solid;border-left:1.5px solid}
+.hero .ramka i:nth-child(4){bottom:0;right:0;border-bottom:1.5px solid;border-right:1.5px solid}
+
+/* parametry pod pierwszym ekranem */
+.parametry{background:var(--ink);color:#fff}
+.parametry ul{list-style:none;margin:0;padding:22px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.parametry li{font-size:15px;color:rgba(255,255,255,.75);line-height:1.35;padding-left:16px;border-left:3px solid var(--yel)}
+.parametry li:nth-child(even){border-color:var(--red)}
+.parametry b{display:block;font:700 24px/1.1 BC,sans-serif;color:#fff;margin-bottom:2px}
+
+section{padding:96px 0}
+.naglowek{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:48px}
+.naglowek p{max-width:520px;margin:0;color:var(--mut)}
+
+/* oferta */
+.oferta{background:#fff}
+.karty{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.karta{color:var(--ink)}
+.karta .foto{color:var(--red);margin:9px 9px 22px}
+.karta img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.karta h3{margin-bottom:10px}
+.karta p{color:var(--mut);font-size:16px;margin-bottom:12px}
+.karta ul{margin:0;padding:0;list-style:none;font-size:15.5px}
+.karta li{padding:7px 0;border-top:1px solid var(--line)}
+
+/* dla kogo */
+.dlakogo{background:var(--ink);color:rgba(255,255,255,.82)}
+.dlakogo h2,.dlakogo h3{color:#fff}
+.dlakogo .siatka{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:start}
+.dlakogo .foto{color:var(--yel);margin:9px}
+.dlakogo .foto img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.dlakogo .foto figcaption{font-size:14px;color:rgba(255,255,255,.6);margin-top:12px}
+.grupy{display:grid;gap:0;margin-top:34px}
+.grupa{padding:22px 0;border-top:1px solid rgba(255,255,255,.16)}
+.grupa h3{font-size:24px;margin-bottom:6px}
+.grupa p{margin:0;font-size:16px}
+.dlakogo .btn{margin-top:30px}
+
+/* produkcja: galeria przesuwana */
+.produkcja{background:var(--grey);overflow:hidden}
+.tasma{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 24px;padding:12px 24px 18px;margin:0 -24px;scrollbar-width:none;cursor:grab;-webkit-overflow-scrolling:touch}
+.tasma::-webkit-scrollbar{display:none}
+.tasma.ciagnij{cursor:grabbing;scroll-snap-type:none}
+.tasma figure{flex:0 0 min(440px,78vw);margin:0;scroll-snap-align:start;color:var(--ink)}
+.tasma .ciecie{margin:9px}
+.tasma img{width:100%;aspect-ratio:4/3;object-fit:cover;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.tasma figcaption{font-size:15.5px;color:var(--mut);margin:16px 9px 0;line-height:1.45}
+.tasma figcaption b{display:block;color:var(--ink);font:700 22px/1.15 BC,sans-serif;margin-bottom:4px}
+.strzalki{display:flex;gap:10px;flex:none}
+.strzalki button{width:52px;height:52px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;border-radius:3px;display:grid;place-items:center}
+.strzalki button:hover{background:var(--ink);color:#fff}
+.strzalki svg{width:20px;height:20px}
+
+/* kolor */
+.kolor .siatka{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.kolor .foto{color:var(--red);margin:9px}
+.kolor .foto img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.kolor h2{margin-bottom:24px}
+.kolor .lista{margin:26px 0 0;padding:0;list-style:none}
+.kolor .lista li{padding:12px 0 12px 28px;border-top:1px solid var(--line);position:relative}
+.kolor .lista li::before{content:"";position:absolute;left:0;top:19px;width:12px;height:12px;border:1.5px solid var(--red);border-radius:50%;background:linear-gradient(var(--red),var(--red)) center/1.5px 18px no-repeat,linear-gradient(var(--red),var(--red)) center/18px 1.5px no-repeat}
+
+/* kontakt */
+.kontakt{background:var(--grey)}
+.kontakt .siatka{display:grid;grid-template-columns:1fr 1.15fr;gap:64px}
+.dane h2{margin-bottom:24px}
+.dane address{font-style:normal;font-size:18px;margin-bottom:24px}
+.dane address b{font-family:BC,sans-serif;font-size:24px;color:var(--ink);display:block}
+.dane .linki{display:grid;gap:10px;margin-bottom:28px}
+.dane .linki a{font:700 26px/1.2 BC,sans-serif;text-decoration:none;color:var(--ink)}
+.dane .linki a:hover{color:var(--red)}
+.mapa{aspect-ratio:16/10;background:#dfe2e6;position:relative}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mapa span{position:absolute;inset:0;display:grid;place-items:center;color:var(--mut);font-size:15px}
+form{background:#fff;padding:36px;border-top:6px solid var(--red)}
+form h3{margin-bottom:6px}
+form .opis{color:var(--mut);font-size:15.5px;margin-bottom:22px}
+.pole{margin-bottom:16px}
+.pole label{display:block;font-weight:600;font-size:15px;margin-bottom:6px;color:var(--ink)}
+.pole input,.pole textarea,.pole select{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid #C4C8CD;border-radius:3px;background:#fff;color:var(--ink)}
+.pole input:focus,.pole textarea:focus,.pole select:focus{outline:none;border-color:var(--ink)}
+.pole textarea{min-height:120px;resize:vertical}
+.dwa{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.zgoda{display:flex;gap:10px;font-size:14px;color:var(--mut);margin:6px 0 20px;line-height:1.45}
+.zgoda input{margin-top:3px;width:18px;height:18px;flex:none;accent-color:var(--red)}
+.komunikat{display:none;margin-top:14px;font-size:15px;color:var(--ink);background:#FFF9C2;padding:12px 14px}
+
+footer{background:var(--ink);color:rgba(255,255,255,.7);font-size:15px}
+footer .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px;padding-top:56px;padding-bottom:28px}
+footer .logo{width:150px;color:#fff;margin-bottom:16px}
+footer h4{font:700 20px/1.2 BC,sans-serif;color:#fff;margin:0 0 12px}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid rgba(255,255,255,.14);padding-top:22px;margin-top:8px}
+
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+@media (min-width:2000px){:root{--w:1440px}body{font-size:18px}}
+@media (max-width:1180px){
+  .menu{gap:18px}.menu a{font-size:15px}
+  .karty{grid-template-columns:repeat(2,1fr);gap:40px 32px}
+}
+@media (max-width:980px){
+  .menu,.top .tel{display:none}
+  .burger{display:block}
+  .menu.otwarte{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);padding:8px 24px 20px;box-shadow:0 14px 24px rgba(0,0,0,.08)}
+  .menu.otwarte a{padding:14px 0;border-bottom:1px solid var(--line);font-size:18px}
+  .menu.otwarte .tel-m{display:flex}
+  .parametry ul{grid-template-columns:repeat(2,1fr)}
+  .dlakogo .siatka,.kolor .siatka,.kontakt .siatka{grid-template-columns:1fr;gap:44px}
+  .kolor .foto{order:-1}
+  footer .wrap{grid-template-columns:1fr 1fr}
+  footer .wrap>div:first-child{grid-column:1/-1}
+}
+.tel-m{display:none;align-items:center;gap:10px;margin-top:14px;font:700 24px/1 BC,sans-serif;color:var(--red);text-decoration:none}
+@media (max-width:720px){
+  body{font-size:16.5px}
+  .wrap{padding:0 18px}
+  .top .wrap{height:62px}
+  .logo{width:118px}
+  .hero{min-height:calc(100svh - 62px)}
+  .hero picture img{object-position:86% 50%}
+  .hero::before{background:linear-gradient(180deg,rgba(18,18,16,.05) 0%,rgba(18,18,16,.22) 28%,rgba(18,18,16,.84) 60%,rgba(18,18,16,.92) 100%)}
+  .hero .wrap{padding-top:40px;padding-bottom:40px}
+  .hero h1{font-size:clamp(34px,10vw,44px);margin-bottom:14px}
+  .hero p{font-size:16px;line-height:1.5;margin-bottom:24px}
+  .hero .cta{gap:10px}
+  .hero .cta .btn{flex:1 1 100%;min-height:50px}
+  .hero .ramka{inset:14px}
+  .hero .ramka i{width:18px;height:18px}
+  section{padding:68px 0}
+  .naglowek{flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:32px}
+  .karty{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 18px;gap:20px;margin:0 -18px;padding:0 18px 8px;scrollbar-width:none}
+  .karty::-webkit-scrollbar{display:none}
+  .karta{flex:0 0 80vw;scroll-snap-align:start}
+  .parametry ul{gap:16px 14px;padding:20px 0}
+  .parametry b{font-size:21px}
+  .parametry li{font-size:14px;padding-left:12px}
+  .strzalki{display:none}
+  .tasma{gap:18px;padding:10px 18px 14px;margin:0 -18px;scroll-padding:0 18px}
+  form{padding:26px 20px}
+  .dwa{grid-template-columns:1fr;gap:0}
+  .dane .linki a{font-size:24px}
+  footer .wrap{gap:28px 20px;padding-top:44px}
+  footer .dol{flex-direction:column}
+}
+@media (max-width:720px) and (max-height:700px){
+  .hero h1{font-size:33px}
+  .hero .wrap{padding-top:28px;padding-bottom:28px}
+  .hero p{margin-bottom:24px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="RB Print - drukarnia, strona główna">
+      <svg viewBox="0 0 240 104" role="img" aria-hidden="true">
+        <path fill="#FFED00" d="M26 44C58 13 140 1 202 11c23 4 37 14 33 29-9-14-50-22-103-20-46 2-80 11-106 24z"/>
+        <path fill="#E4001E" d="M6 56c12 36 104 54 186 26 18-6 34-20 40-34-18 24-64 42-122 42-52 0-86-12-104-34z"/>
+        <g transform="skewX(-14)">
+          <text x="58" y="63" fill="currentColor" font-family="BC,'Arial Narrow',sans-serif" font-weight="700" font-size="44" letter-spacing="1">RB PRINT</text>
+          <text x="76" y="80" fill="currentColor" font-family="BC,'Arial Narrow',sans-serif" font-weight="700" font-size="14.5" letter-spacing="4.6">DRUKARNIA</text>
+        </g>
+      </svg>
+    </a>
+    <nav class="menu" id="menu" aria-label="Menu główne">
+      <a href="#oferta">Oferta</a>
+      <a href="#dla-kogo">Dla kogo</a>
+      <a href="#produkcja">Realizacje</a>
+      <a href="#o-nas">O nas</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="tel-m" href="tel:+48500050662">tel. 500 050 662</a>
+    </nav>
+    <a class="tel" href="tel:+48500050662"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 2.5h3.2l1.6 4-2 1.3a10 10 0 0 0 5.4 5.4l1.3-2 4 1.6V16a1.5 1.5 0 0 1-1.5 1.5A15 15 0 0 1 2.5 4 1.5 1.5 0 0 1 4 2.5z"/></svg>500 050 662</a>
+    <button class="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+  <picture>
+    <img src="img/etykiety-1024.webp" srcset="img/etykiety-640.webp 640w, img/etykiety-1024.webp 1024w, img/etykiety-1600.webp 1600w, img/etykiety-2400.webp 2400w, img/etykiety-3264.webp 3264w" sizes="(max-aspect-ratio:4/3) 134vh, 100vw" width="3264" height="2448" alt="Arkusz etykiet samoprzylepnych po druku offsetowym i nacinaniu w drukarni RB Print" fetchpriority="high">
+  </picture>
+  <div class="ramka" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <div class="hero-txt">
+      <h1>Drukarnia pod Kielcami, która drukuje precyzyjnie i na czas</h1>
+      <p>Druk offsetowy do formatu B1+, druk cyfrowy, introligatornia i uszlachetnianie w jednym miejscu w Zagnańsku. Od 2009 roku dla agencji, wydawnictw, przemysłu i innych drukarni.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="#kontakt">Zapytaj o wycenę</a>
+        <a class="btn btn-line" href="tel:+48500050662"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 2.5h3.2l1.6 4-2 1.3a10 10 0 0 0 5.4 5.4l1.3-2 4 1.6V16a1.5 1.5 0 0 1-1.5 1.5A15 15 0 0 1 2.5 4 1.5 1.5 0 0 1 4 2.5z"/></svg>500 050 662</a>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="pasek" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<div class="parametry">
+  <div class="wrap">
+    <ul>
+      <li><b>B1+</b>druk offsetowy, CMYK i Pantone</li>
+      <li><b>od 1 egz.</b>druk cyfrowy do formatu B2</li>
+      <li><b>115 cm</b>cięcie, falcowanie do B1+</li>
+      <li><b>UV wybiórczo</b>lakiery, folie, soft touch</li>
+    </ul>
+  </div>
+</div>
+
+<section class="oferta" id="oferta">
+  <div class="wrap">
+    <div class="naglowek">
+      <h2>Od arkusza do gotowego produktu</h2>
+      <p>Drukujemy, wykańczamy i uszlachetniamy na miejscu. Przyjmujemy też zlecenia skomplikowane, które trudno zlecić gdzie indziej: złożone falcowanie map i wyszukane uszlachetnianie.</p>
+    </div>
+    <div class="karty">
+      <article class="karta">
+        <div class="foto ciecie"><img src="img/offset-480.webp" srcset="img/offset-480.webp 480w, img/offset-800.webp 800w" sizes="(max-width:720px) 92vw, (max-width:1180px) 45vw, 280px" width="800" height="600" loading="lazy" alt="Arkusze na wykładaniu maszyny offsetowej"></div>
+        <h3>Druk offsetowy</h3>
+        <p>Do większych nakładów, z wiernym odwzorowaniem kolorów.</p>
+        <ul><li>format do B1+</li><li>CMYK i Pantone</li><li>papier 50-400 g/m²</li><li>lakier zabezpieczający</li></ul>
+      </article>
+      <article class="karta">
+        <div class="foto ciecie"><img src="img/cyfrowy-480.webp" srcset="img/cyfrowy-480.webp 480w, img/cyfrowy-800.webp 800w" sizes="(max-width:720px) 92vw, (max-width:1180px) 45vw, 280px" width="800" height="600" loading="lazy" alt="Maszyna do druku cyfrowego"></div>
+        <h3>Druk cyfrowy</h3>
+        <p>Małe serie i druki personalizowane, bez czekania między zleceniami.</p>
+        <ul><li>format do B2</li><li>CMYK</li><li>opłacalny od 1 egzemplarza</li><li>personalizacja</li></ul>
+      </article>
+      <article class="karta">
+        <div class="foto ciecie"><img src="img/introligatornia-480.webp" srcset="img/introligatornia-480.webp 480w, img/introligatornia-800.webp 800w" sizes="(max-width:720px) 92vw, (max-width:1180px) 45vw, 280px" width="800" height="600" loading="lazy" alt="Broszura po falcowaniu i oprawie w introligatorni RB Print"></div>
+        <h3>Introligatornia</h3>
+        <p>Szeroka obróbka po druku, także dla innych drukarni.</p>
+        <ul><li>cięcie do 115 cm</li><li>falcowanie do B1+: zig-zag, ołtarzyk, krzyżowe</li><li>oprawa zeszytowa A7-A3, klejona PUR i hot-melt</li><li>spirala, sztancowanie</li></ul>
+      </article>
+      <article class="karta">
+        <div class="foto ciecie"><img src="img/uszlachetnianie-480.webp" srcset="img/uszlachetnianie-480.webp 480w, img/uszlachetnianie-800.webp 800w" sizes="(max-width:720px) 92vw, (max-width:1180px) 45vw, 280px" width="800" height="600" loading="lazy" alt="Logo podkreślone lakierem UV wybiórczym"></div>
+        <h3>Uszlachetnianie</h3>
+        <p>Efekty, które wyróżniają produkt na półce.</p>
+        <ul><li>lakier UV pełny i wybiórczy</li><li>efekt hybrydowy mat/połysk i struktura</li><li>lakiery zapachowe</li><li>folia błysk, mat, soft touch</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="dlakogo" id="dla-kogo">
+  <div class="wrap siatka">
+    <div>
+      <h2>Dla kogo drukujemy</h2>
+      <div class="grupy">
+        <div class="grupa"><h3>Agencje reklamowe i studia graficzne</h3><p>Ulotki, katalogi, broszury, plakaty, wizytówki, etykiety, naklejki, zawieszki i opakowania kartonowe. Liczy się jakość i termin, więc pilnujemy obu.</p></div>
+        <div class="grupa"><h3>Wydawnictwa</h3><p>Książki, broszury, albumy, katalogi, kalendarze i kolorowanki, wykonane w całości u nas.</p></div>
+        <div class="grupa"><h3>Przemysł</h3><p>Instrukcje obsługi dla motoryzacji, meblarstwa, branży sanitarnej i budowlanej: klejone, szyte drutem, falcowane. Do tego opakowania kartonowe, kartoniki pod blistry i owijki.</p></div>
+        <div class="grupa"><h3>Inne drukarnie</h3><p>Od początku wspieramy firmy z branży, także największe drukarnie w Polsce: druk arkuszowy, uszlachetnianie, falcowanie map, oprawa zeszytowa. Terminowo i poufnie.</p></div>
+      </div>
+      <a class="btn btn-yel" href="#kontakt">Wyślij zapytanie</a>
+    </div>
+    <figure class="foto ciecie" style="margin:9px">
+      <img src="img/mapy-kwidzyn-1024.webp" srcset="img/mapy-kwidzyn-640.webp 640w, img/mapy-kwidzyn-1024.webp 1024w, img/mapy-kwidzyn-1600.webp 1600w" sizes="(max-width:980px) 92vw, 560px" width="1600" height="1200" loading="lazy" alt="Plany miasta Kwidzyn falcowane z okładką, wydrukowane w RB Print">
+      <figcaption>Plan miasta Kwidzyn: mapa falcowana z doklejaną okładką.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="produkcja" id="produkcja">
+  <div class="wrap">
+    <div class="naglowek">
+      <h2>Prosto z naszej produkcji</h2>
+      <div class="strzalki">
+        <button type="button" data-kier="-1" aria-label="Poprzednie zdjęcie"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12.5 4l-6 6 6 6"/></svg></button>
+        <button type="button" data-kier="1" aria-label="Następne zdjęcie"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M7.5 4l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="tasma" id="tasma">
+      <figure><div class="ciecie"><img src="img/mapa-okladka-520.webp" srcset="img/mapa-okladka-520.webp 520w, img/mapa-okladka-1040.webp 1040w" sizes="(max-width:720px) 78vw, 440px" width="1040" height="780" loading="lazy" alt="Mapa falcowana z doklejaną okładką"></div><figcaption><b>Mapy i przewodniki z okładką</b>Falcowane do formatu B1, także na papierach odpornych na wodę. Złam 5xDL to dla nas codzienność.</figcaption></figure>
+      <figure><div class="ciecie"><img src="img/naklejki-520.webp" srcset="img/naklejki-520.webp 520w, img/naklejki-1040.webp 1040w" sizes="(max-width:720px) 78vw, 440px" width="1040" height="780" loading="lazy" alt="Etykiety samoprzylepne na arkuszu"></div><figcaption><b>Etykiety i naklejki</b>Duże i powtarzalne nakłady, także do publikacji z naklejkami, np. kolorowanek.</figcaption></figure>
+      <figure><div class="ciecie"><img src="img/broszura-520.webp" srcset="img/broszura-520.webp 520w, img/broszura-1040.webp 1040w" sizes="(max-width:720px) 78vw, 440px" width="1040" height="780" loading="lazy" alt="Broszura szyta drutem z podwójną rozkładówką"></div><figcaption><b>Broszury z podwójną rozkładówką</b>Szyte drutem, z rozkładaną stroną w środku.</figcaption></figure>
+      <figure><div class="ciecie"><img src="img/mapa-falcowana-520.webp" srcset="img/mapa-falcowana-520.webp 520w, img/mapa-falcowana-1040.webp 1040w" sizes="(max-width:720px) 78vw, 440px" width="1040" height="780" loading="lazy" alt="Rozłożona mapa falcowana"></div><figcaption><b>Skomplikowane złamy</b>Mapy falcowane w harmonijkę i krzyżowo, z bigowaniem i perforacją w linii.</figcaption></figure>
+      <figure><div class="ciecie"><img src="img/nacinanie-520.webp" srcset="img/nacinanie-520.webp 520w, img/nacinanie-1040.webp 1040w" sizes="(max-width:720px) 78vw, 440px" width="1040" height="780" loading="lazy" alt="Nacięty arkusz papieru samoprzylepnego"></div><figcaption><b>Nacinanie w trakcie druku</b>Papier samoprzylepny nacinamy już podczas druku offsetowego. Przy dużych nakładach naklejek to wyraźna oszczędność.</figcaption></figure>
+      <figure><div class="ciecie"><img src="img/gazetka-520.webp" srcset="img/gazetka-520.webp 520w, img/gazetka-718.webp 718w" sizes="(max-width:720px) 78vw, 440px" width="718" height="539" loading="lazy" alt="Gazetka A5 klejona"></div><figcaption><b>Gazetki klejone</b>Ekonomiczne, w różnych formatach, objętościach i gramaturach. Do handlu i jako instrukcje.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="kolor" id="o-nas">
+  <div class="wrap siatka">
+    <div>
+      <h2>Kolor sprawdzony, zanim ruszy nakład</h2>
+      <p>Odwzorowanie barw kontrolujemy spektrofotometrem X-Rite eXact 2 Plus. Wiemy, jak ważne jest dla klienta, żeby kolor na arkuszu był taki sam jak w projekcie.</p>
+      <p>RB Print założyło dwóch kolegów z branży, którzy postanowili wykorzystać wiedzę i doświadczenie we własnej firmie. Działamy od 2009 roku i stale inwestujemy w ludzi i park maszynowy.</p>
+      <ul class="lista">
+        <li>Zarządzanie kolorem w CMYK i Pantone</li>
+        <li>Próbki uszlachetnień wysyłamy na życzenie</li>
+        <li>Pomagamy przygotować projekt pod lakier i folię</li>
+      </ul>
+    </div>
+    <figure class="foto ciecie" style="margin:9px">
+      <img src="img/spektrofotometr-1024.webp" srcset="img/spektrofotometr-640.webp 640w, img/spektrofotometr-1024.webp 1024w, img/spektrofotometr-1600.webp 1600w" sizes="(max-width:980px) 92vw, 560px" width="1600" height="1200" loading="lazy" alt="Spektrofotometr X-Rite eXact 2 Plus w drukarni RB Print">
+    </figure>
+  </div>
+</section>
+
+<section class="kontakt" id="kontakt">
+  <div class="wrap siatka">
+    <div class="dane">
+      <h2>Zapytaj o wycenę</h2>
+      <address><b>RB PRINT Sp. z o.o.</b>ul. Kielecka 3/10<br>26-050 Zagnańsk</address>
+      <div class="linki">
+        <a href="tel:+48500050662">500 050 662</a>
+        <a href="tel:+48500049957">500 049 957</a>
+        <a href="mailto:bok@rbprint.com">bok@rbprint.com</a>
+      </div>
+      <div class="mapa" id="mapa" data-src="https://www.google.com/maps?q=Kielecka+3,+26-050+Zagna%C5%84sk&amp;output=embed"><span>Mapa dojazdu</span></div>
+    </div>
+    <form id="formularz" novalidate>
+      <h3>Opisz zlecenie</h3>
+      <p class="opis">Napisz, co mamy wydrukować: produkt, nakład, format, papier i wykończenie. Odpowiemy z wyceną.</p>
+      <div class="dwa">
+        <div class="pole"><label for="f-imie">Imię i nazwisko / firma</label><input id="f-imie" name="imie" autocomplete="name" required></div>
+        <div class="pole"><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="pole"><label for="f-mail">E-mail</label><input id="f-mail" name="email" type="email" autocomplete="email" required></div>
+      <div class="pole"><label for="f-rodzaj">Rodzaj druku</label>
+        <select id="f-rodzaj" name="rodzaj"><option>Druk offsetowy</option><option>Druk cyfrowy</option><option>Instrukcje obsługi</option><option>Mapy, falcowanie</option><option>Uszlachetnianie</option><option>Opakowania kartonowe</option><option>Usługa dla drukarni</option><option>Inne</option></select></div>
+      <div class="pole"><label for="f-tresc">Szczegóły zlecenia</label><textarea id="f-tresc" name="tresc" placeholder="np. katalog A4, 48 stron, 2000 szt., kreda 130 g, okładka 250 g z folią mat" required></textarea></div>
+      <label class="zgoda"><input type="checkbox" required> Wyrażam zgodę na przetwarzanie moich danych w celu przygotowania wyceny.</label>
+      <button class="btn btn-red" type="submit">Wyślij zapytanie</button>
+      <p class="komunikat" id="komunikat">To podgląd strony, formularz nie wysyła jeszcze wiadomości.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<div class="pasek" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<footer>
+  <div class="wrap">
+    <div>
+      <svg class="logo" viewBox="0 0 240 104" aria-hidden="true" style="display:block">
+        <path fill="#FFED00" d="M26 44C58 13 140 1 202 11c23 4 37 14 33 29-9-14-50-22-103-20-46 2-80 11-106 24z"/>
+        <path fill="#E4001E" d="M6 56c12 36 104 54 186 26 18-6 34-20 40-34-18 24-64 42-122 42-52 0-86-12-104-34z"/>
+        <g transform="skewX(-14)"><text x="58" y="63" fill="#fff" font-family="BC,'Arial Narrow',sans-serif" font-weight="700" font-size="44" letter-spacing="1">RB PRINT</text><text x="76" y="80" fill="#fff" font-family="BC,'Arial Narrow',sans-serif" font-weight="700" font-size="14.5" letter-spacing="4.6">DRUKARNIA</text></g>
+      </svg>
+      <p>Drukarnia offsetowa i cyfrowa z introligatornią. Zagnańsk, powiat kielecki.</p>
+    </div>
+    <div>
+      <h4>Kontakt</h4>
+      <ul><li>ul. Kielecka 3/10, 26-050 Zagnańsk</li><li><a href="tel:+48500050662">500 050 662</a></li><li><a href="tel:+48500049957">500 049 957</a></li><li><a href="mailto:bok@rbprint.com">bok@rbprint.com</a></li></ul>
+    </div>
+    <div>
+      <h4>Oferta</h4>
+      <ul><li><a href="#oferta">Druk offsetowy</a></li><li><a href="#oferta">Druk cyfrowy</a></li><li><a href="#oferta">Introligatornia</a></li><li><a href="#oferta">Uszlachetnianie</a></li><li><a href="#dla-kogo">Opakowania kartonowe</a></li></ul>
+    </div>
+    <div class="dol">
+      <span>© <span id="rok">2026</span> RB PRINT Sp. z o.o.</span>
+      <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=rbprint.com&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+    </div>
+  </div>
+</footer>
+
+<script defer>
+document.addEventListener('DOMContentLoaded',function(){
+  document.getElementById('rok').textContent=new Date().getFullYear();
+  var b=document.querySelector('.burger'),m=document.getElementById('menu');
+  b.addEventListener('click',function(){var o=m.classList.toggle('otwarte');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Zamknij menu':'Otwórz menu')});
+  m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('otwarte');b.setAttribute('aria-expanded','false')}});
+  // galeria: przeciąganie myszą i strzałki
+  var t=document.getElementById('tasma'),x0=0,s0=0,ciag=false,ruch=0;
+  t.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;ciag=true;ruch=0;x0=e.clientX;s0=t.scrollLeft;t.classList.add('ciagnij')});
+  window.addEventListener('pointermove',function(e){if(!ciag)return;ruch=e.clientX-x0;t.scrollLeft=s0-ruch});
+  window.addEventListener('pointerup',function(){if(!ciag)return;ciag=false;t.classList.remove('ciagnij');var w=t.querySelector('figure').offsetWidth+28;t.scrollTo({left:Math.round(t.scrollLeft/w)*w,behavior:'smooth'})});
+  document.querySelectorAll('.strzalki button').forEach(function(k){k.addEventListener('click',function(){var w=t.querySelector('figure').offsetWidth+28;t.scrollBy({left:w*k.dataset.kier,behavior:'smooth'})})});
+  // mapa dopiero przy przewinięciu
+  var mp=document.getElementById('mapa');
+  new IntersectionObserver(function(en,o){if(en[0].isIntersecting){var f=document.createElement('iframe');f.src=mp.dataset.src;f.title='Mapa dojazdu do RB Print';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';mp.appendChild(f);o.disconnect()}},{rootMargin:'300px'}).observe(mp);
+  document.getElementById('formularz').addEventListener('submit',function(e){e.preventDefault();document.getElementById('komunikat').style.display='block'});
+});
+</script>
+</body>
+</html>
