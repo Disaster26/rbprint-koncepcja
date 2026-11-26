@@ -6,6 +6,10 @@
 <meta name="robots" content="noindex, nofollow" data-podglad>
 <title>Drukarnia RB Print Zagnańsk / Kielce - druk offsetowy, cyfrowy, introligatornia</title>
 <meta name="description" content="Drukarnia RB Print pod Kielcami: druk offsetowy do B1+, druk cyfrowy do B2, introligatornia, falcowanie map, lakierowanie UV wybiórcze. Dla agencji, wydawnictw, przemysłu i drukarni.">
+<link rel="canonical" href="https://rbprint.com/">
+<meta property="og:title" content="Drukarnia RB Print Zagnańsk / Kielce - druk offsetowy, cyfrowy, introligatornia">
+<meta property="og:description" content="Drukarnia RB Print pod Kielcami: druk offsetowy do B1+, druk cyfrowy do B2, introligatornia, falcowanie map, lakierowanie UV wybiórcze. Dla agencji, wydawnictw, przemysłu i drukarni.">
+<meta property="og:type" content="website">
 <meta name="theme-color" content="#1A1A18">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preload" as="font" type="font/woff2" href="fonts/barlow-condensed-latin-700.woff2" crossorigin>
@@ -244,13 +248,159 @@ footer .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wra
   .hero .wrap{padding-top:28px;padding-bottom:28px}
   .hero p{margin-bottom:24px}
 }
+
+/* menu z podmenu oferty */
+.menu .ma{position:relative;display:flex;align-items:center}
+.menu .ma>a::after{content:"";display:inline-block;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-3px) rotate(45deg);margin-left:9px}
+.sub{position:absolute;top:100%;left:-22px;min-width:300px;background:#fff;border-top:4px solid var(--red);box-shadow:0 18px 30px rgba(0,0,0,.12);padding:10px 0;display:none;z-index:60}
+.sub a{display:block;padding:9px 22px;border:0!important;font-weight:400;font-size:15.5px;white-space:nowrap}
+.sub a:hover,.sub a[aria-current]{background:var(--grey);color:var(--red)}
+.ma:hover .sub,.ma:focus-within .sub{display:block}
+.menu>a[aria-current],.ma>a[aria-current]{border-color:var(--red)}
+
+/* naglowek podstrony: panel marki + zdjecie w natywnej wielkosci */
+.ph{position:relative;background:var(--ink);color:#fff;overflow:hidden;padding:0;display:grid;grid-template-columns:1fr 46%;min-height:440px}
+.ph.bez-foto{grid-template-columns:1fr;min-height:0}
+.ph-txt{position:relative;z-index:2;padding:72px 56px 64px max(24px,calc((100vw - var(--w))/2 + 24px));display:flex;flex-direction:column;justify-content:flex-end}
+.ph.bez-foto .ph-txt{padding-top:64px;padding-bottom:56px}
+.ph picture{position:relative;display:block;min-height:100%}
+.ph picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph h1{color:#fff;font-size:clamp(38px,4.2vw,62px);max-width:760px;margin:0 0 16px}
+.ph p{max-width:600px;font-size:clamp(17px,1.3vw,19px);color:rgba(255,255,255,.9);margin:0}
+.ph .ramka{position:absolute;inset:24px;z-index:3;pointer-events:none;color:rgba(255,255,255,.7)}
+.ph .ramka i{position:absolute;width:24px;height:24px}
+.ph .ramka i:nth-child(1){top:0;left:0;border-top:1.5px solid;border-left:1.5px solid}
+.ph .ramka i:nth-child(2){top:0;right:0;border-top:1.5px solid;border-right:1.5px solid}
+.ph .ramka i:nth-child(3){bottom:0;left:0;border-bottom:1.5px solid;border-left:1.5px solid}
+.ph .ramka i:nth-child(4){bottom:0;right:0;border-bottom:1.5px solid;border-right:1.5px solid}
+.okruszki{list-style:none;margin:0 0 22px;padding:0;display:flex;flex-wrap:wrap;gap:6px 10px;font-size:14.5px;color:rgba(255,255,255,.75)}
+.okruszki li+li::before{content:"/";margin-right:10px;color:var(--yel)}
+.okruszki a{text-decoration:none}.okruszki a:hover{color:#fff}
+
+/* tresc podstrony */
+.tresc .siatka{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:start}
+.tresc h2{margin-bottom:22px}
+.tresc .lead{font-size:20px;color:var(--ink)}
+.tresc h3{margin:34px 0 10px}
+.param{margin:0;border-top:3px solid var(--ink)}
+.param div{display:grid;grid-template-columns:42% 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.param dt{font:700 20px/1.2 BC,sans-serif;color:var(--ink)}
+.param dd{margin:0;font-size:16px}
+.punkty{margin:22px 0 0;padding:0;list-style:none}
+.punkty li{padding:11px 0 11px 28px;border-top:1px solid var(--line);position:relative}
+.punkty li::before{content:"";position:absolute;left:0;top:18px;width:12px;height:12px;border:1.5px solid var(--red);border-radius:50%;background:linear-gradient(var(--red),var(--red)) center/1.5px 18px no-repeat,linear-gradient(var(--red),var(--red)) center/18px 1.5px no-repeat}
+.zdjecia{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:8px}
+.zdjecia figure{margin:9px;color:var(--ink)}
+.zdjecia img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.zdjecia figcaption{font-size:15px;color:var(--mut);margin-top:12px;line-height:1.45}
+.szara{background:var(--grey)}
+.boks{background:var(--ink);color:rgba(255,255,255,.85);padding:34px}
+.boks h3{color:#fff;margin:0 0 10px}
+.boks p:last-child{margin:0}
+.pierwsze .foto{color:var(--red);margin:9px}
+.pierwsze .foto img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* pas wyceny */
+.wycena{background:var(--yel);padding:56px 0}
+.wycena .wrap{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
+.wycena h2{font-size:clamp(30px,3.4vw,44px);max-width:700px}
+.wycena p{margin:8px 0 0;color:var(--ink);max-width:640px}
+.wycena .przyciski{display:flex;gap:12px;flex-wrap:wrap}
+.btn-ink{background:var(--ink);color:#fff}.btn-ink:hover{background:#000}
+.btn-ink-line{border-color:var(--ink);color:var(--ink)}.btn-ink-line:hover{background:var(--ink);color:#fff}
+
+/* inne uslugi */
+.inne .lista-uslug{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px;margin:0;padding:0;list-style:none}
+.inne .lista-uslug a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;border-top:1px solid var(--line);text-decoration:none;font:700 23px/1.15 BC,sans-serif;color:var(--ink)}
+.inne .lista-uslug a::after{content:"";width:9px;height:9px;border-top:2px solid var(--red);border-right:2px solid var(--red);transform:rotate(45deg);flex:none}
+.inne .lista-uslug a:hover{color:var(--red)}
+
+/* oferta - przeglad */
+.oferta-lista{display:grid;grid-template-columns:repeat(3,1fr);gap:48px 32px}
+.oferta-lista a{text-decoration:none;color:var(--ink);display:block}
+.oferta-lista .foto{color:var(--red);margin:9px 9px 20px}
+.oferta-lista img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .4s}
+.oferta-lista a:hover img{transform:scale(1.02)}
+.oferta-lista h2{font-size:30px;margin-bottom:8px}
+.oferta-lista p{color:var(--mut);font-size:16px;margin:0}
+.oferta-lista .tylko-tekst{background:var(--ink);color:#fff;aspect-ratio:4/3;display:flex;align-items:flex-end;padding:24px;font:700 26px/1.1 BC,sans-serif;margin:9px 9px 20px;position:relative}
+.oferta-lista .tylko-tekst span{color:var(--yel)}
+
+/* nowosci */
+.wpis{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center;padding:56px 0;border-top:1px solid var(--line)}
+.wpis:first-child{border-top:0;padding-top:0}
+.wpis:nth-child(even) .wpis-foto{order:2}
+.wpis-foto{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.wpis-foto figure{margin:9px;color:var(--red)}
+.wpis-foto figure:first-child{grid-column:1/-1}
+.wpis-foto img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.wpis h2{font-size:clamp(28px,3vw,40px);margin-bottom:16px}
+
+/* galeria */
+.siatka-galerii{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.siatka-galerii button{border:0;padding:0;margin:9px;background:none;cursor:zoom-in;color:var(--ink);display:block}
+.siatka-galerii img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:opacity .2s}
+.siatka-galerii button:hover img{opacity:.85}
+.podglad{position:fixed;inset:0;z-index:100;background:rgba(14,14,12,.94);display:none;align-items:center;justify-content:center;padding:24px}
+.podglad.otwarte{display:flex}
+.podglad img{max-width:min(1000px,100%);max-height:84vh;width:auto;height:auto}
+.podglad button{position:absolute;background:none;border:2px solid rgba(255,255,255,.7);color:#fff;width:52px;height:52px;border-radius:3px;cursor:pointer;font:700 22px/1 Bw,sans-serif}
+.podglad .zamknij{top:18px;right:18px}
+.podglad .pop{left:18px;top:50%;transform:translateY(-50%)}
+.podglad .nast{right:18px;top:50%;transform:translateY(-50%)}
+
+/* kontakt */
+.plik input{padding:11px}
+.plik small{display:block;color:var(--mut);font-size:13.5px;margin-top:6px}
+.ukryte{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.zgoda a{color:var(--ink)}
+.godziny{margin:0 0 26px;font-size:16px;color:var(--mut)}
+
+/* polityka */
+.dokument{max-width:820px}
+.dokument h2{font-size:30px;margin:38px 0 12px}
+.dokument ul{padding-left:20px}
+
+@media (max-width:1180px){.oferta-lista{grid-template-columns:repeat(2,1fr)}.siatka-galerii{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:980px){
+  .ph{grid-template-columns:1fr;min-height:0}
+  .ph picture{order:-1;aspect-ratio:16/9}
+  .ph-txt{padding:40px 24px 44px}
+  .menu.otwarte .ma{flex-direction:column;align-items:stretch}
+  .menu.otwarte .ma>a::after{display:none}
+  .menu.otwarte .sub{display:block;position:static;box-shadow:none;border:0;padding:0 0 6px 14px;min-width:0}
+  .menu.otwarte .sub a{padding:10px 0;font-size:16px;border-bottom:1px solid var(--line)!important;white-space:normal}
+  .menu{max-height:calc(100svh - 72px);overflow-y:auto}
+  .tresc .siatka,.wpis{grid-template-columns:1fr;gap:40px}
+  .wpis:nth-child(even) .wpis-foto{order:0}
+  .zdjecia{grid-template-columns:repeat(2,1fr)}
+  .inne .lista-uslug{grid-template-columns:1fr 1fr}
+}
+@media (max-width:720px){
+  .ph-txt{padding:34px 18px 38px}
+  .ph.bez-foto .ph-txt{padding-top:40px;padding-bottom:40px}
+  .ph .ramka{inset:12px}.ph .ramka i{width:16px;height:16px}
+  .ph h1{font-size:clamp(32px,9vw,42px)}
+  .ph p{font-size:16px}
+  .tresc .lead{font-size:18px}
+  .param div{grid-template-columns:1fr;gap:2px}
+  .zdjecia{grid-template-columns:1fr;gap:18px}
+  .oferta-lista{grid-template-columns:1fr;gap:36px}
+  .siatka-galerii{grid-template-columns:repeat(2,1fr);gap:8px}
+  .inne .lista-uslug{grid-template-columns:1fr}
+  .wycena{padding:44px 0}
+  .wycena .przyciski .btn{flex:1 1 100%}
+  .boks{padding:26px 22px}
+  .wpis{padding:44px 0}
+}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://rbprint.com/#firma", "name": "RB PRINT Sp. z o.o.", "description": "Drukarnia offsetowa i cyfrowa z introligatornią i uszlachetnianiem druków.", "url": "https://rbprint.com/", "telephone": ["+48500050662", "+48500049957"], "email": "bok@rbprint.com", "foundingDate": "2009", "address": {"@type": "PostalAddress", "streetAddress": "ul. Kielecka 3/10", "postalCode": "26-050", "addressLocality": "Zagnańsk", "addressCountry": "PL"}, "vatID": "PL9592063802", "logo": "https://rbprint.com/img/favicon.svg"}</script>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="#" aria-label="RB Print - drukarnia, strona główna">
+    <a class="logo" href="./" aria-label="RB Print - drukarnia, strona główna">
       <svg viewBox="0 0 240 104" role="img" aria-hidden="true">
         <path fill="#FFED00" d="M26 44C58 13 140 1 202 11c23 4 37 14 33 29-9-14-50-22-103-20-46 2-80 11-106 24z"/>
         <path fill="#E4001E" d="M6 56c12 36 104 54 186 26 18-6 34-20 40-34-18 24-64 42-122 42-52 0-86-12-104-34z"/>
@@ -261,11 +411,11 @@ footer .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wra
       </svg>
     </a>
     <nav class="menu" id="menu" aria-label="Menu główne">
-      <a href="#oferta">Oferta</a>
-      <a href="#dla-kogo">Dla kogo</a>
-      <a href="#produkcja">Realizacje</a>
-      <a href="#o-nas">O nas</a>
-      <a href="#kontakt">Kontakt</a>
+      <div class="ma"><a href="oferta.html">Oferta</a><div class="sub"><a href="druk-offsetowy.html">Druk offsetowy</a><a href="druk-cyfrowy.html">Druk cyfrowy</a><a href="introligatornia.html">Introligatornia</a><a href="uszlachetnianie.html">Uszlachetnianie</a><a href="druk-instrukcji.html">Druk instrukcji obsługi</a><a href="opakowania-kartonowe.html">Opakowania kartonowe</a><a href="oferta-dla-agencji.html">Oferta dla agencji</a><a href="oferta-dla-wydawnictw.html">Oferta dla wydawnictw</a><a href="uslugi-dla-branzy-poligraficznej.html">Usługi dla branży poligraficznej</a></div></div>
+      <a href="o-firmie.html">O firmie</a>
+      <a href="galeria.html">Galeria</a>
+      <a href="nowosci.html">Nowości</a>
+      <a href="kontakt.html">Kontakt</a>
       <a class="tel-m" href="tel:+48500050662">tel. 500 050 662</a>
     </nav>
     <a class="tel" href="tel:+48500050662"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 2.5h3.2l1.6 4-2 1.3a10 10 0 0 0 5.4 5.4l1.3-2 4 1.6V16a1.5 1.5 0 0 1-1.5 1.5A15 15 0 0 1 2.5 4 1.5 1.5 0 0 1 4 2.5z"/></svg>500 050 662</a>
@@ -274,6 +424,7 @@ footer .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wra
 </header>
 
 <main>
+
 <section class="hero" style="padding:0">
   <picture>
     <img src="img/etykiety-1024.webp" srcset="img/etykiety-640.webp 640w, img/etykiety-1024.webp 1024w, img/etykiety-1600.webp 1600w, img/etykiety-2400.webp 2400w, img/etykiety-3264.webp 3264w" sizes="(max-aspect-ratio:4/3) 134vh, 100vw" width="3264" height="2448" alt="Arkusz etykiet samoprzylepnych po druku offsetowym i nacinaniu w drukarni RB Print" fetchpriority="high">
@@ -284,7 +435,7 @@ footer .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wra
       <h1>Drukarnia pod Kielcami, która drukuje precyzyjnie i na czas</h1>
       <p>Druk offsetowy do formatu B1+, druk cyfrowy, introligatornia i uszlachetnianie w jednym miejscu w Zagnańsku. Od 2009 roku dla agencji, wydawnictw, przemysłu i innych drukarni.</p>
       <div class="cta">
-        <a class="btn btn-red" href="#kontakt">Zapytaj o wycenę</a>
+        <a class="btn btn-red" href="kontakt.html">Zapytaj o wycenę</a>
         <a class="btn btn-line" href="tel:+48500050662"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 2.5h3.2l1.6 4-2 1.3a10 10 0 0 0 5.4 5.4l1.3-2 4 1.6V16a1.5 1.5 0 0 1-1.5 1.5A15 15 0 0 1 2.5 4 1.5 1.5 0 0 1 4 2.5z"/></svg>500 050 662</a>
       </div>
     </div>
@@ -311,30 +462,31 @@ footer .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wra
     </div>
     <div class="karty">
       <article class="karta">
-        <div class="foto ciecie"><img src="img/offset-480.webp" srcset="img/offset-480.webp 480w, img/offset-800.webp 800w" sizes="(max-width:720px) 92vw, (max-width:1180px) 45vw, 280px" width="800" height="600" loading="lazy" alt="Arkusze na wykładaniu maszyny offsetowej"></div>
-        <h3>Druk offsetowy</h3>
+        <a class="foto ciecie" style="display:block" href="druk-offsetowy.html" aria-label="Druk offsetowy"><img src="img/offset-480.webp" srcset="img/offset-480.webp 480w, img/offset-800.webp 800w" sizes="(max-width:720px) 92vw, (max-width:1180px) 45vw, 280px" width="800" height="600" loading="lazy" alt="Arkusze na wykładaniu maszyny offsetowej"></a>
+        <h3><a href="druk-offsetowy.html" style="text-decoration:none">Druk offsetowy</a></h3>
         <p>Do większych nakładów, z wiernym odwzorowaniem kolorów.</p>
         <ul><li>format do B1+</li><li>CMYK i Pantone</li><li>papier 50-400 g/m²</li><li>lakier zabezpieczający</li></ul>
       </article>
       <article class="karta">
-        <div class="foto ciecie"><img src="img/cyfrowy-480.webp" srcset="img/cyfrowy-480.webp 480w, img/cyfrowy-800.webp 800w" sizes="(max-width:720px) 92vw, (max-width:1180px) 45vw, 280px" width="800" height="600" loading="lazy" alt="Maszyna do druku cyfrowego"></div>
-        <h3>Druk cyfrowy</h3>
+        <a class="foto ciecie" style="display:block" href="druk-cyfrowy.html" aria-label="Druk cyfrowy"><img src="img/cyfrowy-480.webp" srcset="img/cyfrowy-480.webp 480w, img/cyfrowy-800.webp 800w" sizes="(max-width:720px) 92vw, (max-width:1180px) 45vw, 280px" width="800" height="600" loading="lazy" alt="Maszyna do druku cyfrowego"></a>
+        <h3><a href="druk-cyfrowy.html" style="text-decoration:none">Druk cyfrowy</a></h3>
         <p>Małe serie i druki personalizowane, bez czekania między zleceniami.</p>
         <ul><li>format do B2</li><li>CMYK</li><li>opłacalny od 1 egzemplarza</li><li>personalizacja</li></ul>
       </article>
       <article class="karta">
-        <div class="foto ciecie"><img src="img/introligatornia-480.webp" srcset="img/introligatornia-480.webp 480w, img/introligatornia-800.webp 800w" sizes="(max-width:720px) 92vw, (max-width:1180px) 45vw, 280px" width="800" height="600" loading="lazy" alt="Broszura po falcowaniu i oprawie w introligatorni RB Print"></div>
-        <h3>Introligatornia</h3>
+        <a class="foto ciecie" style="display:block" href="introligatornia.html" aria-label="Introligatornia"><img src="img/introligatornia-480.webp" srcset="img/introligatornia-480.webp 480w, img/introligatornia-800.webp 800w" sizes="(max-width:720px) 92vw, (max-width:1180px) 45vw, 280px" width="800" height="600" loading="lazy" alt="Broszura po falcowaniu i oprawie w introligatorni RB Print"></a>
+        <h3><a href="introligatornia.html" style="text-decoration:none">Introligatornia</a></h3>
         <p>Szeroka obróbka po druku, także dla innych drukarni.</p>
         <ul><li>cięcie do 115 cm</li><li>falcowanie do B1+: zig-zag, ołtarzyk, krzyżowe</li><li>oprawa zeszytowa A7-A3, klejona PUR i hot-melt</li><li>spirala, sztancowanie</li></ul>
       </article>
       <article class="karta">
-        <div class="foto ciecie"><img src="img/uszlachetnianie-480.webp" srcset="img/uszlachetnianie-480.webp 480w, img/uszlachetnianie-800.webp 800w" sizes="(max-width:720px) 92vw, (max-width:1180px) 45vw, 280px" width="800" height="600" loading="lazy" alt="Logo podkreślone lakierem UV wybiórczym"></div>
-        <h3>Uszlachetnianie</h3>
+        <a class="foto ciecie" style="display:block" href="uszlachetnianie.html" aria-label="Uszlachetnianie"><img src="img/uszlachetnianie-480.webp" srcset="img/uszlachetnianie-480.webp 480w, img/uszlachetnianie-800.webp 800w" sizes="(max-width:720px) 92vw, (max-width:1180px) 45vw, 280px" width="800" height="600" loading="lazy" alt="Logo podkreślone lakierem UV wybiórczym"></a>
+        <h3><a href="uszlachetnianie.html" style="text-decoration:none">Uszlachetnianie</a></h3>
         <p>Efekty, które wyróżniają produkt na półce.</p>
         <ul><li>lakier UV pełny i wybiórczy</li><li>efekt hybrydowy mat/połysk i struktura</li><li>lakiery zapachowe</li><li>folia błysk, mat, soft touch</li></ul>
       </article>
     </div>
+    <a class="btn btn-red" href="oferta.html" style="margin-top:44px">Cała oferta</a>
   </div>
 </section>
 
@@ -343,12 +495,12 @@ footer .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wra
     <div>
       <h2>Dla kogo drukujemy</h2>
       <div class="grupy">
-        <div class="grupa"><h3>Agencje reklamowe i studia graficzne</h3><p>Ulotki, katalogi, broszury, plakaty, wizytówki, etykiety, naklejki, zawieszki i opakowania kartonowe. Liczy się jakość i termin, więc pilnujemy obu.</p></div>
-        <div class="grupa"><h3>Wydawnictwa</h3><p>Książki, broszury, albumy, katalogi, kalendarze i kolorowanki, wykonane w całości u nas.</p></div>
-        <div class="grupa"><h3>Przemysł</h3><p>Instrukcje obsługi dla motoryzacji, meblarstwa, branży sanitarnej i budowlanej: klejone, szyte drutem, falcowane. Do tego opakowania kartonowe, kartoniki pod blistry i owijki.</p></div>
-        <div class="grupa"><h3>Inne drukarnie</h3><p>Od początku wspieramy firmy z branży, także największe drukarnie w Polsce: druk arkuszowy, uszlachetnianie, falcowanie map, oprawa zeszytowa. Terminowo i poufnie.</p></div>
+        <div class="grupa"><h3><a href="oferta-dla-agencji.html" style="text-decoration:none">Agencje reklamowe i studia graficzne</a></h3><p>Ulotki, katalogi, broszury, plakaty, wizytówki, etykiety, naklejki, zawieszki i opakowania kartonowe. Liczy się jakość i termin, więc pilnujemy obu.</p></div>
+        <div class="grupa"><h3><a href="oferta-dla-wydawnictw.html" style="text-decoration:none">Wydawnictwa</a></h3><p>Książki, broszury, albumy, katalogi, kalendarze i kolorowanki, wykonane w całości u nas.</p></div>
+        <div class="grupa"><h3><a href="druk-instrukcji.html" style="text-decoration:none">Przemysł</a></h3><p>Instrukcje obsługi dla motoryzacji, meblarstwa, branży sanitarnej i budowlanej: klejone, szyte drutem, falcowane. Do tego opakowania kartonowe, kartoniki pod blistry i owijki.</p></div>
+        <div class="grupa"><h3><a href="uslugi-dla-branzy-poligraficznej.html" style="text-decoration:none">Inne drukarnie</a></h3><p>Od początku wspieramy firmy z branży, także największe drukarnie w Polsce: druk arkuszowy, uszlachetnianie, falcowanie map, oprawa zeszytowa. Terminowo i poufnie.</p></div>
       </div>
-      <a class="btn btn-yel" href="#kontakt">Wyślij zapytanie</a>
+      <a class="btn btn-yel" href="kontakt.html">Wyślij zapytanie</a>
     </div>
     <figure class="foto ciecie" style="margin:9px">
       <img src="img/mapy-kwidzyn-1024.webp" srcset="img/mapy-kwidzyn-640.webp 640w, img/mapy-kwidzyn-1024.webp 1024w, img/mapy-kwidzyn-1600.webp 1600w" sizes="(max-width:980px) 92vw, 560px" width="1600" height="1200" loading="lazy" alt="Plany miasta Kwidzyn falcowane z okładką, wydrukowane w RB Print">
@@ -374,10 +526,11 @@ footer .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wra
       <figure><div class="ciecie"><img src="img/nacinanie-520.webp" srcset="img/nacinanie-520.webp 520w, img/nacinanie-1040.webp 1040w" sizes="(max-width:720px) 78vw, 440px" width="1040" height="780" loading="lazy" alt="Nacięty arkusz papieru samoprzylepnego"></div><figcaption><b>Nacinanie w trakcie druku</b>Papier samoprzylepny nacinamy już podczas druku offsetowego. Przy dużych nakładach naklejek to wyraźna oszczędność.</figcaption></figure>
       <figure><div class="ciecie"><img src="img/gazetka-520.webp" srcset="img/gazetka-520.webp 520w, img/gazetka-718.webp 718w" sizes="(max-width:720px) 78vw, 440px" width="718" height="539" loading="lazy" alt="Gazetka A5 klejona"></div><figcaption><b>Gazetki klejone</b>Ekonomiczne, w różnych formatach, objętościach i gramaturach. Do handlu i jako instrukcje.</figcaption></figure>
     </div>
+    <a class="btn btn-red" href="nowosci.html" style="margin-top:28px">Wszystkie nowości</a>
   </div>
 </section>
 
-<section class="kolor" id="o-nas">
+<section class="kolor" id="kolor">
   <div class="wrap siatka">
     <div>
       <h2>Kolor sprawdzony, zanim ruszy nakład</h2>
@@ -388,6 +541,7 @@ footer .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wra
         <li>Próbki uszlachetnień wysyłamy na życzenie</li>
         <li>Pomagamy przygotować projekt pod lakier i folię</li>
       </ul>
+      <a class="btn btn-red" href="o-firmie.html" style="margin-top:28px">Poznaj nas</a>
     </div>
     <figure class="foto ciecie" style="margin:9px">
       <img src="img/spektrofotometr-1024.webp" srcset="img/spektrofotometr-640.webp 640w, img/spektrofotometr-1024.webp 1024w, img/spektrofotometr-1600.webp 1600w" sizes="(max-width:980px) 92vw, 560px" width="1600" height="1200" loading="lazy" alt="Spektrofotometr X-Rite eXact 2 Plus w drukarni RB Print">
@@ -405,25 +559,36 @@ footer .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wra
         <a href="tel:+48500049957">500 049 957</a>
         <a href="mailto:bok@rbprint.com">bok@rbprint.com</a>
       </div>
-      <div class="mapa" id="mapa" data-src="https://www.google.com/maps?q=Kielecka+3,+26-050+Zagna%C5%84sk&amp;output=embed"><span>Mapa dojazdu</span></div>
+      <div class="mapa"><iframe src="https://www.google.com/maps?q=Kielecka+3,+26-050+Zagna%C5%84sk&amp;output=embed" title="Mapa dojazdu do RB Print" referrerpolicy="no-referrer-when-downgrade" loading="lazy"></iframe></div>
     </div>
-    <form id="formularz" novalidate>
-      <h3>Opisz zlecenie</h3>
-      <p class="opis">Napisz, co mamy wydrukować: produkt, nakład, format, papier i wykończenie. Odpowiemy z wyceną.</p>
+    <form id="formularz" novalidate enctype="multipart/form-data">
+      <h3>Zapytanie o wycenę</h3>
+      <p class="opis">Opisz zlecenie: produkt, nakład, format, papier i wykończenie. Odpowiemy z wyceną.</p>
       <div class="dwa">
         <div class="pole"><label for="f-imie">Imię i nazwisko / firma</label><input id="f-imie" name="imie" autocomplete="name" required></div>
         <div class="pole"><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
       </div>
       <div class="pole"><label for="f-mail">E-mail</label><input id="f-mail" name="email" type="email" autocomplete="email" required></div>
-      <div class="pole"><label for="f-rodzaj">Rodzaj druku</label>
-        <select id="f-rodzaj" name="rodzaj"><option>Druk offsetowy</option><option>Druk cyfrowy</option><option>Instrukcje obsługi</option><option>Mapy, falcowanie</option><option>Uszlachetnianie</option><option>Opakowania kartonowe</option><option>Usługa dla drukarni</option><option>Inne</option></select></div>
-      <div class="pole"><label for="f-tresc">Szczegóły zlecenia</label><textarea id="f-tresc" name="tresc" placeholder="np. katalog A4, 48 stron, 2000 szt., kreda 130 g, okładka 250 g z folią mat" required></textarea></div>
-      <label class="zgoda"><input type="checkbox" required> Wyrażam zgodę na przetwarzanie moich danych w celu przygotowania wyceny.</label>
+      <div class="dwa">
+        <div class="pole"><label for="f-rodzaj">Rodzaj produktu</label>
+          <select id="f-rodzaj" name="rodzaj"><option>Druk offsetowy</option><option>Druk cyfrowy</option><option>Instrukcje obsługi</option><option>Mapy, falcowanie</option><option>Uszlachetnianie</option><option>Opakowania kartonowe</option><option>Usługa dla drukarni</option><option>Inne</option></select></div>
+        <div class="pole"><label for="f-naklad">Nakład</label><input id="f-naklad" name="naklad" inputmode="numeric" placeholder="np. 2000 szt."></div>
+      </div>
+      <div class="dwa">
+        <div class="pole"><label for="f-format">Format</label><input id="f-format" name="format" placeholder="np. A4, B1"></div>
+        <div class="pole"><label for="f-papier">Papier</label><input id="f-papier" name="papier" placeholder="np. kreda mat 130 g"></div>
+      </div>
+      <div class="pole"><label for="f-wyk">Wykończenie</label><input id="f-wyk" name="wykonczenie" placeholder="np. oprawa PUR, folia soft touch, lakier UV wybiórczy"></div>
+      <div class="pole"><label for="f-tresc">Szczegóły zlecenia</label><textarea id="f-tresc" name="tresc" placeholder="np. katalog 48 stron, okładka 250 g z folią mat, termin do 15.01" required></textarea></div>
+      <div class="pole plik"><label for="f-plik">Plik (opcjonalnie)</label><input id="f-plik" name="plik" type="file" accept=".pdf,.jpg,.jpeg,.png,.zip,.ai,.eps,.tif,.tiff"><small>PDF, JPG, PNG, ZIP, AI, EPS lub TIFF, do 20 MB. Większe pliki prosimy przesłać linkiem w treści.</small></div>
+      <div class="ukryte" aria-hidden="true"><label for="f-www">Nie wypełniaj</label><input id="f-www" name="www" tabindex="-1" autocomplete="off"></div>
+      <label class="zgoda"><input type="checkbox" required> <span>Wyrażam zgodę na przetwarzanie moich danych w celu przygotowania wyceny. Administratorem danych jest RB PRINT Sp. z o.o., szczegóły w <a href="polityka-prywatnosci.html">polityce prywatności</a>.</span></label>
       <button class="btn btn-red" type="submit">Wyślij zapytanie</button>
-      <p class="komunikat" id="komunikat">To podgląd strony, formularz nie wysyła jeszcze wiadomości.</p>
+      <p class="komunikat" id="komunikat">To wersja testowa strony, formularz zacznie wysyłać wiadomości po uruchomieniu na rbprint.com.</p>
     </form>
   </div>
 </section>
+
 </main>
 
 <div class="pasek" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -435,7 +600,7 @@ footer .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wra
         <path fill="#E4001E" d="M6 56c12 36 104 54 186 26 18-6 34-20 40-34-18 24-64 42-122 42-52 0-86-12-104-34z"/>
         <g transform="skewX(-14)"><text x="58" y="63" fill="#fff" font-family="BC,'Arial Narrow',sans-serif" font-weight="700" font-size="44" letter-spacing="1">RB PRINT</text><text x="76" y="80" fill="#fff" font-family="BC,'Arial Narrow',sans-serif" font-weight="700" font-size="14.5" letter-spacing="4.6">DRUKARNIA</text></g>
       </svg>
-      <p>Drukarnia offsetowa i cyfrowa z introligatornią. Zagnańsk, powiat kielecki.</p>
+      <p>Drukarnia offsetowa i cyfrowa z introligatornią. Zagnańsk, powiat kielecki. Drukujemy precyzyjnie i na czas.</p>
     </div>
     <div>
       <h4>Kontakt</h4>
@@ -443,10 +608,10 @@ footer .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wra
     </div>
     <div>
       <h4>Oferta</h4>
-      <ul><li><a href="#oferta">Druk offsetowy</a></li><li><a href="#oferta">Druk cyfrowy</a></li><li><a href="#oferta">Introligatornia</a></li><li><a href="#oferta">Uszlachetnianie</a></li><li><a href="#dla-kogo">Opakowania kartonowe</a></li></ul>
+      <ul><li><a href="druk-offsetowy.html">Druk offsetowy</a></li><li><a href="druk-cyfrowy.html">Druk cyfrowy</a></li><li><a href="introligatornia.html">Introligatornia</a></li><li><a href="uszlachetnianie.html">Uszlachetnianie</a></li><li><a href="druk-instrukcji.html">Druk instrukcji obsługi</a></li><li><a href="opakowania-kartonowe.html">Opakowania kartonowe</a></li></ul>
     </div>
     <div class="dol">
-      <span>© <span id="rok">2026</span> RB PRINT Sp. z o.o.</span>
+      <span>© <span id="rok">2026</span> RB PRINT Sp. z o.o. · <a href="polityka-prywatnosci.html">Polityka prywatności</a></span>
       <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=rbprint.com&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
     </div>
   </div>
@@ -454,20 +619,26 @@ footer .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wra
 
 <script defer>
 document.addEventListener('DOMContentLoaded',function(){
-  document.getElementById('rok').textContent=new Date().getFullYear();
+  var r=document.getElementById('rok');if(r)r.textContent=new Date().getFullYear();
   var b=document.querySelector('.burger'),m=document.getElementById('menu');
   b.addEventListener('click',function(){var o=m.classList.toggle('otwarte');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Zamknij menu':'Otwórz menu')});
-  m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('otwarte');b.setAttribute('aria-expanded','false')}});
-  // galeria: przeciąganie myszą i strzałki
-  var t=document.getElementById('tasma'),x0=0,s0=0,ciag=false,ruch=0;
-  t.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;ciag=true;ruch=0;x0=e.clientX;s0=t.scrollLeft;t.classList.add('ciagnij')});
-  window.addEventListener('pointermove',function(e){if(!ciag)return;ruch=e.clientX-x0;t.scrollLeft=s0-ruch});
-  window.addEventListener('pointerup',function(){if(!ciag)return;ciag=false;t.classList.remove('ciagnij');var w=t.querySelector('figure').offsetWidth+28;t.scrollTo({left:Math.round(t.scrollLeft/w)*w,behavior:'smooth'})});
-  document.querySelectorAll('.strzalki button').forEach(function(k){k.addEventListener('click',function(){var w=t.querySelector('figure').offsetWidth+28;t.scrollBy({left:w*k.dataset.kier,behavior:'smooth'})})});
-  // mapa dopiero przy przewinięciu
-  var mp=document.getElementById('mapa');
-  new IntersectionObserver(function(en,o){if(en[0].isIntersecting){var f=document.createElement('iframe');f.src=mp.dataset.src;f.title='Mapa dojazdu do RB Print';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';mp.appendChild(f);o.disconnect()}},{rootMargin:'300px'}).observe(mp);
-  document.getElementById('formularz').addEventListener('submit',function(e){e.preventDefault();document.getElementById('komunikat').style.display='block'});
+  var t=document.getElementById('tasma');
+  if(t){var x0=0,s0=0,ciag=false;
+    t.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;ciag=true;x0=e.clientX;s0=t.scrollLeft;t.classList.add('ciagnij')});
+    window.addEventListener('pointermove',function(e){if(!ciag)return;t.scrollLeft=s0-(e.clientX-x0)});
+    window.addEventListener('pointerup',function(){if(!ciag)return;ciag=false;t.classList.remove('ciagnij');var w=t.querySelector('figure').offsetWidth+28;t.scrollTo({left:Math.round(t.scrollLeft/w)*w,behavior:'smooth'})});
+    document.querySelectorAll('.strzalki button').forEach(function(k){k.addEventListener('click',function(){var w=t.querySelector('figure').offsetWidth+28;t.scrollBy({left:w*k.dataset.kier,behavior:'smooth'})})});}
+  var f=document.getElementById('formularz');
+  if(f)f.addEventListener('submit',function(e){e.preventDefault();document.getElementById('komunikat').style.display='block'});
+  var g=document.getElementById('podglad');
+  if(g){var L=[].slice.call(document.querySelectorAll('.siatka-galerii button')),i=0,im=g.querySelector('img');
+    function pokaz(n){i=(n+L.length)%L.length;im.src=L[i].dataset.duze;im.alt=L[i].querySelector('img').alt}
+    L.forEach(function(k,n){k.addEventListener('click',function(){pokaz(n);g.classList.add('otwarte');g.querySelector('.zamknij').focus()})});
+    g.querySelector('.zamknij').addEventListener('click',function(){g.classList.remove('otwarte')});
+    g.querySelector('.pop').addEventListener('click',function(){pokaz(i-1)});
+    g.querySelector('.nast').addEventListener('click',function(){pokaz(i+1)});
+    g.addEventListener('click',function(e){if(e.target===g)g.classList.remove('otwarte')});
+    document.addEventListener('keydown',function(e){if(!g.classList.contains('otwarte'))return;if(e.key==='Escape')g.classList.remove('otwarte');if(e.key==='ArrowLeft')pokaz(i-1);if(e.key==='ArrowRight')pokaz(i+1)});}
 });
 </script>
 </body>
