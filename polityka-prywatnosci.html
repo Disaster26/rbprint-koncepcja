@@ -258,7 +258,7 @@ footer .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wra
 .menu>a[aria-current],.ma>a[aria-current]{border-color:var(--red)}
 
 /* naglowek podstrony: panel marki + zdjecie w natywnej wielkosci */
-.ph{position:relative;background:var(--ink);color:#fff;overflow:hidden;padding:0;display:grid;grid-template-columns:1fr 46%;min-height:440px}
+.ph{position:relative;background:var(--ink);color:#fff;overflow:hidden;padding:0;display:grid;grid-template-columns:1fr min(46%,1000px);min-height:440px}
 .ph.bez-foto{grid-template-columns:1fr;min-height:0}
 .ph-txt{position:relative;z-index:2;padding:72px 56px 64px max(24px,calc((100vw - var(--w))/2 + 24px));display:flex;flex-direction:column;justify-content:flex-end}
 .ph.bez-foto .ph-txt{padding-top:64px;padding-bottom:56px}

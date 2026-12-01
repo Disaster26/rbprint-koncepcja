@@ -259,7 +259,7 @@ footer .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wra
 .menu>a[aria-current],.ma>a[aria-current]{border-color:var(--red)}
 
 /* naglowek podstrony: panel marki + zdjecie w natywnej wielkosci */
-.ph{position:relative;background:var(--ink);color:#fff;overflow:hidden;padding:0;display:grid;grid-template-columns:1fr 46%;min-height:440px}
+.ph{position:relative;background:var(--ink);color:#fff;overflow:hidden;padding:0;display:grid;grid-template-columns:1fr min(46%,1000px);min-height:440px}
 .ph.bez-foto{grid-template-columns:1fr;min-height:0}
 .ph-txt{position:relative;z-index:2;padding:72px 56px 64px max(24px,calc((100vw - var(--w))/2 + 24px));display:flex;flex-direction:column;justify-content:flex-end}
 .ph.bez-foto .ph-txt{padding-top:64px;padding-bottom:56px}
@@ -443,7 +443,7 @@ footer .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wra
 <section class="szara">
   <div class="wrap">
     <div class="naglowek"><h2>Z naszej produkcji</h2></div>
-    <div class="zdjecia"><figure><div class="ciecie"><img src="img/intro-falcowanie-5xdl-1040.webp" srcset="img/intro-falcowanie-5xdl-520.webp 520w, img/intro-falcowanie-5xdl-1040.webp 1040w, img/intro-falcowanie-5xdl-1600.webp 1600w" sizes="(max-width:720px) 92vw, (max-width:980px) 45vw, 380px" width="1600" height="900" loading="lazy" decoding="async" alt="Falcowanie 5xDL na maszynie falcującej"></div><figcaption>Falcowanie 5xDL.</figcaption></figure><figure><div class="ciecie"><img src="img/intro-gilotyna-1000.webp" srcset="img/intro-gilotyna-520.webp 520w, img/intro-gilotyna-1000.webp 1000w" sizes="(max-width:720px) 92vw, (max-width:980px) 45vw, 380px" width="1000" height="665" loading="lazy" decoding="async" alt="Cięcie arkuszy na krajarce"></div><figcaption>Cięcie do formatu 115 cm.</figcaption></figure><figure><div class="ciecie"><img src="img/intro-arkusze-1000.webp" srcset="img/intro-arkusze-520.webp 520w, img/intro-arkusze-1000.webp 1000w" sizes="(max-width:720px) 92vw, (max-width:980px) 45vw, 380px" width="1000" height="662" loading="lazy" decoding="async" alt="Składki po falcowaniu"></div><figcaption>Składki gotowe do oprawy.</figcaption></figure></div>
+    <div class="zdjecia"><figure><div class="ciecie"><img src="img/intro-falcowanie-5xdl-1040.webp" srcset="img/intro-falcowanie-5xdl-520.webp 520w, img/intro-falcowanie-5xdl-1040.webp 1040w, img/intro-falcowanie-5xdl-1600.webp 1600w" sizes="(max-width:720px) 156vw, (max-width:980px) 76vw, 646px" width="1600" height="900" loading="lazy" decoding="async" alt="Falcowanie 5xDL na maszynie falcującej"></div><figcaption>Falcowanie 5xDL.</figcaption></figure><figure><div class="ciecie"><img src="img/intro-gilotyna-1000.webp" srcset="img/intro-gilotyna-520.webp 520w, img/intro-gilotyna-1000.webp 1000w" sizes="(max-width:720px) 156vw, (max-width:980px) 76vw, 646px" width="1000" height="665" loading="lazy" decoding="async" alt="Cięcie arkuszy na krajarce"></div><figcaption>Cięcie do formatu 115 cm.</figcaption></figure><figure><div class="ciecie"><img src="img/intro-arkusze-1000.webp" srcset="img/intro-arkusze-520.webp 520w, img/intro-arkusze-1000.webp 1000w" sizes="(max-width:720px) 156vw, (max-width:980px) 76vw, 646px" width="1000" height="662" loading="lazy" decoding="async" alt="Składki po falcowaniu"></div><figcaption>Składki gotowe do oprawy.</figcaption></figure></div>
   </div>
 </section>
 <section class="wycena">

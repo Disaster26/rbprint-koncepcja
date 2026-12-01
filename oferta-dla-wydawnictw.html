@@ -14,7 +14,7 @@
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preload" as="font" type="font/woff2" href="fonts/barlow-condensed-latin-700.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="fonts/barlow-latin-400.woff2" crossorigin>
-<link rel="preload" as="image" href="img/stos-drukow-667.webp" imagesrcset="img/stos-drukow-520.webp 520w, img/stos-drukow-667.webp 667w" imagesizes="(max-width:980px) 100vw, 46vw" fetchpriority="high">
+<link rel="preload" as="image" href="img/broszura-rozlozona-2-1040.webp" imagesrcset="img/broszura-rozlozona-2-520.webp 520w, img/broszura-rozlozona-2-1040.webp 1040w, img/broszura-rozlozona-2-1600.webp 1600w" imagesizes="(max-width:980px) 100vw, 46vw" fetchpriority="high">
 <style>
 @font-face{font-family:BC;src:url(fonts/barlow-condensed-latin-700.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201E,U+2022,U+2026}
 @font-face{font-family:BC;src:url(fonts/barlow-condensed-pl-700.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0100-024F}
@@ -259,7 +259,7 @@ footer .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wra
 .menu>a[aria-current],.ma>a[aria-current]{border-color:var(--red)}
 
 /* naglowek podstrony: panel marki + zdjecie w natywnej wielkosci */
-.ph{position:relative;background:var(--ink);color:#fff;overflow:hidden;padding:0;display:grid;grid-template-columns:1fr 46%;min-height:440px}
+.ph{position:relative;background:var(--ink);color:#fff;overflow:hidden;padding:0;display:grid;grid-template-columns:1fr min(46%,1000px);min-height:440px}
 .ph.bez-foto{grid-template-columns:1fr;min-height:0}
 .ph-txt{position:relative;z-index:2;padding:72px 56px 64px max(24px,calc((100vw - var(--w))/2 + 24px));display:flex;flex-direction:column;justify-content:flex-end}
 .ph.bez-foto .ph-txt{padding-top:64px;padding-bottom:56px}
@@ -430,7 +430,7 @@ footer .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wra
     <h1>Druk książek, albumów i kalendarzy dla wydawnictw</h1>
     <p>Kompleksowe wykonanie publikacji: od druku po oprawę, w jednym miejscu.</p>
   </div>
-  <picture><img src="img/stos-drukow-667.webp" srcset="img/stos-drukow-520.webp 520w, img/stos-drukow-667.webp 667w" sizes="(max-width:980px) 100vw, 46vw" width="667" height="1000" fetchpriority="high" alt="Stos wydrukowanych publikacji"></picture>
+  <picture><img src="img/broszura-rozlozona-2-1040.webp" srcset="img/broszura-rozlozona-2-520.webp 520w, img/broszura-rozlozona-2-1040.webp 1040w, img/broszura-rozlozona-2-1600.webp 1600w" sizes="(max-width:980px) 100vw, 46vw" width="1600" height="800" fetchpriority="high" alt="Broszura szyta z podwójną rozkładówką, wydrukowana w RB Print"></picture>
   <div class="ramka" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 </section>
 <div class="pasek" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -443,7 +443,7 @@ footer .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wra
 <section class="szara">
   <div class="wrap">
     <div class="naglowek"><h2>Z naszej produkcji</h2></div>
-    <div class="zdjecia"><figure><div class="ciecie"><img src="img/broszura-1040.webp" srcset="img/broszura-520.webp 520w, img/broszura-1040.webp 1040w" sizes="(max-width:720px) 92vw, (max-width:980px) 45vw, 380px" width="1040" height="780" loading="lazy" decoding="async" alt="Broszura szyta drutem z podwójną rozkładówką"></div><figcaption>Broszura z podwójną rozkładówką.</figcaption></figure><figure><div class="ciecie"><img src="img/mapa-okladka-1040.webp" srcset="img/mapa-okladka-520.webp 520w, img/mapa-okladka-1040.webp 1040w" sizes="(max-width:720px) 92vw, (max-width:980px) 45vw, 380px" width="1040" height="780" loading="lazy" decoding="async" alt="Mapa falcowana z doklejaną okładką"></div><figcaption>Mapy i przewodniki z okładką.</figcaption></figure><figure><div class="ciecie"><img src="img/nacinanie-1040.webp" srcset="img/nacinanie-520.webp 520w, img/nacinanie-1040.webp 1040w" sizes="(max-width:720px) 92vw, (max-width:980px) 45vw, 380px" width="1040" height="780" loading="lazy" decoding="async" alt="Nacięty arkusz papieru samoprzylepnego"></div><figcaption>Naklejki do kolorowanek.</figcaption></figure></div>
+    <div class="zdjecia"><figure><div class="ciecie"><img src="img/broszura-1040.webp" srcset="img/broszura-520.webp 520w, img/broszura-1040.webp 1040w" sizes="(max-width:720px) 156vw, (max-width:980px) 76vw, 646px" width="1040" height="780" loading="lazy" decoding="async" alt="Broszura szyta drutem z podwójną rozkładówką"></div><figcaption>Broszura z podwójną rozkładówką.</figcaption></figure><figure><div class="ciecie"><img src="img/mapa-okladka-1040.webp" srcset="img/mapa-okladka-520.webp 520w, img/mapa-okladka-1040.webp 1040w" sizes="(max-width:720px) 156vw, (max-width:980px) 76vw, 646px" width="1040" height="780" loading="lazy" decoding="async" alt="Mapa falcowana z doklejaną okładką"></div><figcaption>Mapy i przewodniki z okładką.</figcaption></figure><figure><div class="ciecie"><img src="img/nacinanie-1040.webp" srcset="img/nacinanie-520.webp 520w, img/nacinanie-1040.webp 1040w" sizes="(max-width:720px) 156vw, (max-width:980px) 76vw, 646px" width="1040" height="780" loading="lazy" decoding="async" alt="Nacięty arkusz papieru samoprzylepnego"></div><figcaption>Naklejki do kolorowanek.</figcaption></figure></div>
   </div>
 </section>
 <section class="wycena">
